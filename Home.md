@@ -20,7 +20,7 @@ If you would like to have a feature that is not currently in development by Vaad
 
 # Releases
 
-Releases to Vaadin Directory are done by hand. Releases to GitHub are (almost) fully automatic. In general, major and minor releases should be in the Directory, whereas maintenance releases may be.
+Releases to Vaadin Directory are done by hand. Releases to GitHub are (almost) fully automatic, as are releases to Maven Central.
 
 # Code quality and repository structure
 
@@ -28,7 +28,7 @@ The repository is structured so that:
 - `master` branch is used only for releases, with each release having its tag there;
 - `development` branch is the default branch; code there should pass tests, but there may be bugs or issues open; it is protected from pushes - only PRs;
 - ticket branches are for work, they should be named according to the ticket(s) they refer to: `NUMBER-scope` (e.g. `100-automated-versions`);
-- `java8` branch is for maintaining backwards compatibility with Java 8 and Vaadin 14; from time to time the code from `master` will be merged into that branch, fixed, pushed and then released in the Directory as a corresponding `-vaadin14` version.
+- `java-8` branch is for maintaining backwards compatibility with Java 8 and Vaadin 14; from time to time the code from `master` will be merged into that branch, fixed, pushed and then released as a corresponding `-vaadin14` version.
 
 Code quality:
 - write good code - document methods, especially non-private ones; use interfaces, avoid duplications, make code readable, use comments, etc.
