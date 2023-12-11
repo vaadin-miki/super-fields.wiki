@@ -7,6 +7,7 @@ Since version `0.18.2` `SuperTextField` and the number fields allow setting the 
  * `SEARCH`
  * `EMAIL`
  * `URL`
+
 It is also possible to set `null` to remove the attribute.
 
 Note that setting the value of that attribute does not have any effect on values supported by the field - it only affects the on-screen keyboard shown when the user focuses the field.
